@@ -1,0 +1,26 @@
+{
+  "productName": "Spatial Hall",
+  "version": "0.1.0",
+  "identifier": "com.spatial-hall.app",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Spatial Hall",
+        "fullscreen": true,
+        "decorations": false,
+        "resizable": true,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}
